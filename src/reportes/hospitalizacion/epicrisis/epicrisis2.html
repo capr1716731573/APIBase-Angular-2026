@@ -1472,13 +1472,13 @@
         {{#each epicrisis_medicos}}
         <tr class="row41">
           <td class="column7 style44 null style46" colspan="35">
-            NOMBRES MEDICOS
+            {{apellidopat_persona}} {{apellidomat_persona}} {{nombre_primario_persona}} {{nombre_secundario_persona}}
           </td>
           <td class="column33 style64 null style64" colspan="10">
-            ESPECILIDAD
+            {{desc_catdetalle}}
           </td>
-          <td class="column33 style64 null style64" colspan="10">SELLO</td>
-          <td class="column33 style64 null style64" colspan="10">PERIODO</td>
+          <td class="column33 style64 null style64" colspan="10"></td>
+          <td class="column33 style64 null style64" colspan="10">{{periodo_desde_epimed}} / {{periodo_hasta_epimed}}</td>
         </tr>
         {{/each}}
         <!-- FIN SECCION I -->
