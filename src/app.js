@@ -25,21 +25,6 @@ rutasAuxliares(app);
 const rutasAdministrador = require('./modulos/administrador.modulo');
 rutasAdministrador(app);
 
-//Modulo Administrador Medico
-const rutasAdministradorMedico = require('./modulos/administrador_medico.modulo');
-rutasAdministradorMedico(app);
-
-//Modulo Historia Clinica
-const rutasHCU = require('./modulos/historia_clinica.modulo');
-rutasHCU(app);
-
-//Modulo Emergencia
-const rutasEmergencia = require('./modulos/emergencia.modulo');
-rutasEmergencia(app);
-
-//Modulo Hospitalizacion
-const rutasHospitalizacion = require('./modulos/hospitalizacion.modulo');
-rutasHospitalizacion(app);
 
 module.exports={
     app
